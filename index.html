@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>네이버 카페 iframe 테스트</title>
+</head>
+<body>
+  <h1>네이버 카페 iframe 테스트</h1>
+  <p>이 페이지가 게시글 본문에 표시되고 버튼을 누를 때 숫자가 바뀌면, 프레임 안에서 스크립트가 실행되고 있습니다.</p>
+  <button type="button" id="check">눌러서 확인</button>
+  <output id="count" aria-live="polite">0</output>
+  <script>
+    const button = document.querySelector('#check');
+    const count = document.querySelector('#count');
+    button.addEventListener('click', () => {
+      count.value = String(Number(count.value) + 1);
+    });
+  </script>
+</body>
+</html>
